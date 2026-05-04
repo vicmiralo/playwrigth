@@ -6,3 +6,11 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Auth state files (contain sensitive session tokens)
+auth/
+tests/.auth/
+
+# Carpetas internas / duplicadas
+.claude/
+e2e-automation-playwright-framework/
